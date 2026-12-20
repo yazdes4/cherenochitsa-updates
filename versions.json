@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "android": { "versionCode": 17, "versionName": "1.6.9" },
+  "android": { "versionCode": 18, "versionName": "1.6.10" },
   "firmware": {
     "cherenochitsa_s3": "2026.12.15-wifi-recovery",
     "orchidroid": "1.6.3"
