@@ -1,8 +1,23 @@
 {
   "schema": 1,
-  "android": { "versionCode": 18, "versionName": "1.6.10" },
+  "android": {
+    "versionCode": 19,
+    "versionName": "1.6.11",
+    "packages": {
+      "ru.cherenochitsa.mist": {
+        "bytes": 18202035,
+        "sha256": "d9cf5c46426012596fc3f11469a2d0342c47964b78687859fe00150d68f6b45e",
+        "signerSha256": "a73a4d72028124b80a7d6b6dc0218361e46913a1da7578ce561e7d72183fbb18"
+      },
+      "ru.cherenochitsa": {
+        "bytes": 19377168,
+        "sha256": "11e4cb168a244fc68ab55687d650672bbfde757d3a0f15330b841f1b369e4ddd",
+        "signerSha256": "a73a4d72028124b80a7d6b6dc0218361e46913a1da7578ce561e7d72183fbb18"
+      }
+    }
+  },
   "firmware": {
-    "cherenochitsa_s3": "2026.12.15-wifi-recovery",
+    "cherenochitsa_s3": "2026.12.20-mist-plan",
     "orchidroid": "1.6.3"
   }
 }
