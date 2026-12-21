@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "versionCode": 20,
-    "versionName": "1.7.2"
+    "versionCode": 21,
+    "versionName": "1.7.3"
   },
   "firmware": {
-    "cherenochitsa_s3": "2026.12.20-mist-schedule",
+    "cherenochitsa_s3": "2026.12.21-mist-runs",
     "orchidroid": "1.6.3"
   }
 }
